@@ -25,6 +25,36 @@ window.addEventListener('scroll', () => {
   }
 });
 
+// --- Typing Animation (hero role line) ---
+const typingText = document.querySelector('.typing-text');
+const roles = ['Python & Django Developer', 'Data Analyst', 'Full-Stack Web Developer', 'IoT Builder', 'Web Researcher'];
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (typingText && !reduceMotion) {
+  let roleIndex = 0;
+  let charIndex = roles[0].length; // first role is already in the HTML
+  let deleting = true;
+
+  const tick = () => {
+    const word = roles[roleIndex];
+    charIndex += deleting ? -1 : 1;
+    typingText.textContent = word.substring(0, charIndex);
+
+    let delay = deleting ? 45 : 90;
+    if (!deleting && charIndex === word.length) {
+      deleting = true;
+      delay = 2200; // hold the full word
+    } else if (deleting && charIndex === 0) {
+      deleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+      delay = 400;
+    }
+    setTimeout(tick, delay);
+  };
+
+  setTimeout(tick, 2500); // show the first role in full before changing
+}
+
 // --- Contact Form Handler (Formspree + WhatsApp / email fallbacks) ---
 const contactForm = document.getElementById('contact-form');
 const CONTACT_EMAIL = 'ihriyasat@gmail.com';

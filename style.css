@@ -1896,3 +1896,20 @@ html[data-theme="light"] .form-status.error { color: #dc2626; }
 
 html[data-theme="light"] .btn-primary,
 html[data-theme="light"] .btn-primary:hover { color: #ffffff; }
+
+/* ===== Hero role typing line ===== */
+.hero-role {
+  min-height: 1.5em;           /* no layout jump while text changes */
+  white-space: nowrap;
+}
+
+.hero-role .typing-text {
+  color: var(--primary);
+  border-right: 2px solid var(--primary);
+  padding-right: 3px;
+  animation: blink-cursor 0.75s step-end infinite;
+}
+
+@media (max-width: 400px) {
+  .hero-role { font-size: 1.1rem; }
+}
