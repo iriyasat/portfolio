@@ -3,10 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <!-- Security: restrict what this page may load/run (GitHub Pages cannot send headers) -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; frame-src https://www.peopleperhour.com; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ibrahim Hasan | Computer Science Graduate & Technical Freelancer</title>
+  <title>Ibrahim Hasan | Python &amp; Django Developer · Data Analyst</title>
+  <meta name="description" content="Ibrahim Hasan, Computer Science graduate (IUB, 2026) and Python/Django developer in Dhaka, Bangladesh. Full-stack ERP internship experience, freelance data research and analysis since 2016. Open to technical, data and operations roles.">
+  <link rel="canonical" href="https://iriyasat.dev/">
+  <meta name="theme-color" content="#090b11">
+  <!-- Link previews (LinkedIn, WhatsApp, X, Facebook) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://iriyasat.dev/">
+  <meta property="og:title" content="Ibrahim Hasan | Python &amp; Django Developer · Data Analyst">
+  <meta property="og:description" content="CS graduate (IUB 2026). Full-stack Django/DRF developer and data analyst with freelance experience since 2016. Open to technical, data and operations roles.">
+  <meta property="og:image" content="https://iriyasat.dev/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Ibrahim Hasan","url":"https://iriyasat.dev/","image":"https://iriyasat.dev/assets/profile-800.jpg","jobTitle":"Python & Django Developer","email":"mailto:ihriyasat@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Independent University, Bangladesh"},"knowsAbout":["Python","Django","Django REST Framework","SQL","MySQL","Data Analysis","IoT"],"sameAs":["https://github.com/iriyasat","https://www.linkedin.com/in/ihriyasat/","https://www.upwork.com/freelancers/~017f0ea234b4368c64","https://www.fiverr.com/s/p3lq1k8","https://www.peopleperhour.com/hire/me/52507182/1576568"]}
+  </script>
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   
@@ -30,8 +46,6 @@
     <div class="bg-orb bg-orb-2"></div>
     <div class="bg-orb bg-orb-3"></div>
     <div class="bg-orb bg-orb-4"></div>
-    <div class="bg-light-beam bg-light-beam-1"></div>
-    <div class="bg-light-beam bg-light-beam-2"></div>
   </div>
 
   <!-- Header / Navigation -->
@@ -47,6 +61,7 @@
         <a href="#experience" class="nav-link">Experience</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#hire" class="nav-link">Hire Me</a>
         <a href="assets/Ibrahim_Hasan_CV.pdf" download="Ibrahim_Hasan_CV.pdf" class="nav-link cv-download"><i class="fa-solid fa-arrow-down-to-line"></i> Resume</a>
         <a href="#contact" class="btn btn-primary contact-btn">Get In Touch</a>
       </nav>
@@ -67,6 +82,7 @@
     <a href="#experience" class="mobile-nav-link">Experience</a>
     <a href="#projects" class="mobile-nav-link">Projects</a>
     <a href="#credentials" class="mobile-nav-link">Credentials</a>
+    <a href="#hire" class="mobile-nav-link">Hire Me</a>
     <a href="assets/Ibrahim_Hasan_CV.pdf" download="Ibrahim_Hasan_CV.pdf" class="mobile-nav-link"><i class="fa-solid fa-arrow-down-to-line"></i> Resume</a>
     <a href="#contact" class="btn btn-primary mobile-contact-btn">Get In Touch</a>
   </div>
@@ -82,35 +98,38 @@
           </div>
           
           <h1 class="hero-title">
-            <span class="greeting">Hi, I'm</span>
             <span class="name">Ibrahim Hasan</span>
           </h1>
 
-          <div class="typing-container">
-            <span class="typing-prefix">Specialized in</span>
-            <span class="typing-text"></span>
-          </div>
+          <p class="hero-role"><span class="role-item">Python &amp; Django Developer</span> <span class="role-sep">·</span> <span class="role-item">Data Analyst</span></p>
 
           <p class="hero-subtitle">
             A Computer Science graduate of Independent University, Bangladesh (Class of 2026). Backed by technical freelancing since 2016, I build full-stack software with Python and Django, implement IoT hardware solutions, and deliver data-driven research and reporting.
           </p>
 
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-accent">
-              <span>View Projects</span> <i class="fa-solid fa-arrow-right"></i>
+            <a href="#hire" class="btn btn-accent">
+              <span>Hire Me</span> <i class="fa-solid fa-arrow-right"></i>
             </a>
             <a href="assets/Ibrahim_Hasan_CV.pdf" download="Ibrahim_Hasan_CV.pdf" class="btn btn-outline">
               <i class="fa-solid fa-file-pdf"></i> <span>Download CV</span>
             </a>
+            <a href="#projects" class="btn btn-ghost">
+              <span>View Projects</span>
+            </a>
           </div>
+
+          <ul class="hero-stats" aria-label="Highlights">
+            <li><strong>10+</strong><span>Years freelancing <br>since 2016</span></li>
+            <li><strong>5</strong><span>Software &amp; IoT <br>projects built</span></li>
+            <li><strong>4</strong><span>Certifications <br>+ 1 award</span></li>
+          </ul>
 
           <div class="social-links">
             <a href="https://github.com/iriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://linkedin.com/in/ihriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://twitter.com/ihriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-            <a href="https://instagram.com/iriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://facebook.com/ihriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="https://wa.me/8801677932666" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.linkedin.com/in/ihriyasat/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:ihriyasat@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://wa.me/8801791928002" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
           </div>
         </div>
 
@@ -119,11 +138,11 @@
           <div class="hero-blob hero-blob-2"></div>
           <div class="profile-card">
             <div class="profile-image-container">
-              <img src="assets/profile.jpg" alt="Ibrahim Hasan Profile" class="profile-img">
+              <img src="assets/profile-800.jpg" alt="Portrait of Ibrahim Hasan" class="profile-img" width="800" height="800" fetchpriority="high">
             </div>
             <div class="profile-meta">
               <h3>Ibrahim Hasan</h3>
-              <p class="profile-role">CS Graduate &amp; Freelancer</p>
+              <p class="profile-role">Software Developer · B.Sc. CS (IUB)</p>
               <div class="meta-item"><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</div>
               <div class="meta-item"><i class="fa-solid fa-envelope"></i> ihriyasat@gmail.com</div>
               <div class="meta-item"><i class="fa-solid fa-phone"></i> +880 1677 932666</div>
@@ -137,7 +156,7 @@
     <section class="about-section section-padding" id="about">
       <div class="container">
         <h2 class="section-title text-center">About Me</h2>
-        <p class="section-subtitle text-center">My background, educational path, and linguistic profile.</p>
+        <p class="section-subtitle text-center">My background, education, and languages.</p>
 
         <div class="about-grid">
           <!-- Bio Column -->
@@ -151,7 +170,7 @@
             </p>
             
             <div class="languages-block">
-              <h3>Linguistic Profile</h3>
+              <h3>Languages</h3>
               <div class="language-items">
                 <div class="lang-item">
                   <span class="lang-name">Bengali</span>
@@ -580,6 +599,50 @@
       </div>
     </section>
 
+    <!-- Hire Me: freelance marketplaces -->
+    <section class="hire-section section-padding" id="hire">
+      <div class="container">
+        <h2 class="section-title text-center">Hire Me</h2>
+        <p class="section-subtitle text-center">Work with me through the freelance platform you already use, with its contracts, reviews and secure payments.</p>
+
+        <div class="hire-grid">
+          <a href="https://www.upwork.com/freelancers/~017f0ea234b4368c64" target="_blank" rel="noopener noreferrer" class="hire-card hire-upwork">
+            <span class="hire-logo"><i class="fa-brands fa-upwork"></i></span>
+            <span class="hire-body">
+              <span class="hire-name">Upwork</span>
+              <span class="hire-desc">Hourly and fixed-price contracts</span>
+            </span>
+            <span class="hire-cta">View profile <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a href="https://www.fiverr.com/s/p3lq1k8" target="_blank" rel="noopener noreferrer" class="hire-card hire-fiverr">
+            <span class="hire-logo"><span class="fiverr-mark">fi</span></span>
+            <span class="hire-body">
+              <span class="hire-name">Fiverr</span>
+              <span class="hire-desc">Ready-to-order service packages</span>
+            </span>
+            <span class="hire-cta">View gigs <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <div class="hire-card hire-pph">
+            <div class="hire-pph-head">
+              <span class="hire-logo"><i class="fa-solid fa-user-clock"></i></span>
+              <span class="hire-body">
+                <span class="hire-name">PeoplePerHour</span>
+                <span class="hire-desc">Freelancing here since 2016: profile, rating and Hourlies</span>
+              </span>
+              <a href="https://www.peopleperhour.com/hire/me/52507182/1576568" target="_blank" rel="noopener noreferrer" class="hire-cta">View profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="pph-embed">
+              <iframe src="https://www.peopleperhour.com/hire/widget/52507182/1576568?width=400&amp;height=100&amp;orientation=horizontal&amp;theme=dark&amp;hourlies=352139%2C1145664"
+                      title="Ibrahim Hasan on PeoplePerHour" width="400" height="96" loading="lazy"
+                      sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact Section -->
     <section class="contact-section section-padding" id="contact">
       <div class="container">
@@ -589,7 +652,7 @@
         <div class="contact-card-container">
           <!-- Instant channels: no form, no waiting -->
           <div class="quick-connect">
-            <a href="https://wa.me/8801677932666?text=Hi%20Ibrahim%2C%20I%20found%20you%20via%20iriyasat.dev%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="quick-card qc-whatsapp">
+            <a href="https://wa.me/8801791928002?text=Hi%20Ibrahim%2C%20I%20found%20you%20via%20iriyasat.dev%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="quick-card qc-whatsapp">
               <i class="fa-brands fa-whatsapp"></i>
               <span class="qc-label">WhatsApp</span>
               <span class="qc-hint">Chat instantly</span>
@@ -663,10 +726,12 @@
         <div class="footer-social-icons">
           <a href="https://github.com/iriyasat" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
           <a href="https://linkedin.com/in/ihriyasat" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.upwork.com/freelancers/~017f0ea234b4368c64" target="_blank" rel="noopener noreferrer" aria-label="Upwork"><i class="fa-brands fa-upwork"></i></a>
+          <a href="https://www.fiverr.com/s/p3lq1k8" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" class="footer-fiverr">fi</a>
           <a href="https://twitter.com/ihriyasat" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
           <a href="https://instagram.com/iriyasat" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
           <a href="https://facebook.com/ihriyasat" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://wa.me/8801677932666" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://wa.me/8801791928002" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
       </div>
     </div>

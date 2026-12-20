@@ -25,50 +25,10 @@ window.addEventListener('scroll', () => {
   }
 });
 
-// --- Typing Animation (Subtitles) ---
-const typingText = document.querySelector('.typing-text');
-const words = ["Full-Stack Django Apps.", "Data Analysis & Reporting.", "IoT Hardware.", "Web Research."];
-let wordIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-let typingDelay = 100;
-
-function type() {
-  const currentWord = words[wordIndex];
-  
-  if (isDeleting) {
-    typingText.textContent = currentWord.substring(0, charIndex - 1);
-    charIndex--;
-    typingDelay = 50;
-  } else {
-    typingText.textContent = currentWord.substring(0, charIndex + 1);
-    charIndex++;
-    typingDelay = 120;
-  }
-  
-  if (!isDeleting && charIndex === currentWord.length) {
-    isDeleting = true;
-    typingDelay = 2000; // Pause at the end of the word
-  } else if (isDeleting && charIndex === 0) {
-    isDeleting = false;
-    wordIndex = (wordIndex + 1) % words.length;
-    typingDelay = 500; // Pause before starting next word
-  }
-  
-  setTimeout(type, typingDelay);
-}
-
-// Start typing animation on DOMContentLoaded
-document.addEventListener("DOMContentLoaded", () => {
-  if (typingText) {
-    setTimeout(type, 1000);
-  }
-});
-
-// --- Contact Form Handler (Self-Hosted Zero 3rd-Party API) ---
+// --- Contact Form Handler (Formspree + WhatsApp / email fallbacks) ---
 const contactForm = document.getElementById('contact-form');
 const CONTACT_EMAIL = 'ihriyasat@gmail.com';
-const WHATSAPP_NUMBER = '8801677932666';
+const WHATSAPP_NUMBER = '8801791928002';
 
 function readContactForm(form) {
   return {
