@@ -1764,42 +1764,6 @@ footer {
   letter-spacing: -0.5px;
 }
 
-/* live PeoplePerHour widget, under the cards */
-.pph-live {
-  max-width: 1020px;
-  margin: 28px auto 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-}
-
-.pph-live-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
-}
-
-.live-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background-color: #fe5000;
-  box-shadow: 0 0 8px #fe5000;
-  animation: pulse-dot 2s infinite;
-}
-
-.pph-live iframe {
-  border: 0;
-  max-width: 100%;
-  border-radius: var(--radius-sm);
-  background-color: #2b2b2b;
-}
-
 @media (min-width: 901px) {
   .hire-desc { min-height: calc(0.92rem * 1.6 * 3); }
 }
