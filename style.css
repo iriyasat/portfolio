@@ -1265,6 +1265,104 @@ header.scrolled .nav-container {
   color: #f87171;
 }
 
+/* Instant contact channels */
+.quick-connect {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.quick-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 22px 12px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.quick-card i {
+  font-size: 1.6rem;
+  margin-bottom: 4px;
+  color: var(--text-main);
+  transition: var(--transition);
+}
+
+.quick-card .qc-label {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.quick-card .qc-hint {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.quick-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-focus);
+  background-color: var(--bg-tertiary);
+}
+
+.qc-whatsapp:hover i { color: #25d366; }
+.qc-email:hover i { color: var(--accent); }
+.qc-linkedin:hover i { color: #0a66c2; }
+
+.contact-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 28px 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.contact-divider::before,
+.contact-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--border-light);
+}
+
+.form-actions {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+}
+
+.btn-whatsapp-send:hover i { color: #25d366; }
+
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.form-status a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .quick-connect { grid-template-columns: 1fr; }
+  .quick-card { flex-direction: row; justify-content: flex-start; padding: 14px 18px; gap: 12px; }
+  .quick-card i { margin: 0; font-size: 1.3rem; width: 24px; }
+  .quick-card .qc-hint { margin-left: auto; }
+  .form-actions { grid-template-columns: 1fr; }
+}
+
 /* --- Footer --- */
 footer {
   border-top: 1px solid var(--border-light);

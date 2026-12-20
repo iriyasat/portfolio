@@ -67,44 +67,69 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // --- Contact Form Handler (Self-Hosted Zero 3rd-Party API) ---
 const contactForm = document.getElementById('contact-form');
+const CONTACT_EMAIL = 'ihriyasat@gmail.com';
+const WHATSAPP_NUMBER = '8801677932666';
+
+function readContactForm(form) {
+  return {
+    name: form.name.value.trim(),
+    email: form.email.value.trim(),
+    subject: form._subject.value.trim(),
+    message: form.message.value.trim()
+  };
+}
+
+function composeText(d) {
+  return `Hi Ibrahim, I'm ${d.name || '(name)'}` +
+    (d.email ? ` (${d.email})` : '') + '.\n\n' +
+    (d.subject ? `Subject: ${d.subject}\n\n` : '') + d.message;
+}
+
 if (contactForm) {
+  const submitBtn = contactForm.querySelector('.btn-submit-form');
+  const submitBtnHTML = submitBtn.innerHTML;
+  const successMsg = document.getElementById('form-success');
+  const errorMsg = document.getElementById('form-error');
+  const mailtoFallback = document.getElementById('form-mailto-fallback');
+  const waBtn = document.getElementById('send-whatsapp');
+
+  // Send the typed message straight into a WhatsApp chat (no server needed)
+  if (waBtn) {
+    waBtn.addEventListener('click', () => {
+      const d = readContactForm(contactForm);
+      if (!d.message) { contactForm.message.focus(); contactForm.message.reportValidity(); return; }
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(composeText(d))}`, '_blank', 'noopener');
+    });
+  }
+
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const submitBtn = contactForm.querySelector('button[type="submit"]');
-    const successMsg = document.getElementById('form-success');
-    const errorMsg = document.getElementById('form-error');
+    successMsg.style.display = 'none';
+    errorMsg.style.display = 'none';
 
-    if (successMsg) successMsg.style.display = 'none';
-    if (errorMsg) errorMsg.style.display = 'none';
+    const d = readContactForm(contactForm);
+    mailtoFallback.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(d.subject || 'Hello from iriyasat.dev')}&body=${encodeURIComponent(composeText(d))}`;
 
     submitBtn.disabled = true;
     submitBtn.innerHTML = '<span>Sending...</span> <i class="fa-solid fa-spinner fa-spin"></i>';
 
-    const name = contactForm.name.value.trim();
-    const email = contactForm.email.value.trim();
-    const subject = contactForm._subject.value.trim();
-    const message = contactForm.message.value.trim();
-
     try {
-      // Deliver email via your self-hosted API (https://api.iriyasat.dev/contact)
-      const mailResponse = await fetch('https://api.iriyasat.dev/contact', {
+      const res = await fetch(contactForm.action, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, subject, message })
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(contactForm)
       });
-
-      if (mailResponse.ok) {
-        if (successMsg) successMsg.style.display = 'block';
+      if (res.ok) {
+        successMsg.style.display = 'block';
         contactForm.reset();
       } else {
-        if (errorMsg) errorMsg.style.display = 'block';
+        errorMsg.style.display = 'block';
       }
     } catch (err) {
-      if (errorMsg) errorMsg.style.display = 'block';
+      errorMsg.style.display = 'block';
     } finally {
       submitBtn.disabled = false;
-      submitBtn.innerHTML = '<span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>';
+      submitBtn.innerHTML = submitBtnHTML;
     }
   });
 }
-
