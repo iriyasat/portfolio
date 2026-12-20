@@ -282,9 +282,12 @@ header.scrolled .nav-container {
 .mobile-nav {
   position: fixed;
   top: 0;
-  right: -100%;
+  right: 0;
   width: 100%;
   height: 100vh;
+  height: 100dvh;
+  transform: translateX(100%);
+  visibility: hidden;
   background-color: var(--bg-primary);
   z-index: 999;
   display: flex;
@@ -298,7 +301,8 @@ header.scrolled .nav-container {
 }
 
 .mobile-nav.active {
-  right: 0;
+  transform: none;
+  visibility: visible;
 }
 
 .mobile-nav-link {
@@ -1913,3 +1917,111 @@ html[data-theme="light"] .btn-primary:hover { color: #ffffff; }
 @media (max-width: 400px) {
   .hero-role { font-size: 1.1rem; }
 }
+
+/* ===== Footer: single centered column, 3 rows ===== */
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.footer-social-icons {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer-meta-info {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 12px;
+  font-size: 0.88rem;
+  color: var(--text-body);
+}
+
+.footer-meta-info i {
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+
+.footer-meta-info a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-meta-info a:hover { color: var(--primary); }
+.footer-sep { color: var(--text-muted); }
+
+.copyright {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 480px) {
+  .footer-social-icons { max-width: 240px; }
+  .footer-sep { display: none; }
+  .footer-meta-info { flex-direction: column; }
+}
+
+/* ===== Mobile responsiveness hardening ===== */
+/* Never allow sideways scrolling from decorative glows or off-canvas menus */
+html, body { overflow-x: clip; max-width: 100%; }
+.hero-section { overflow-x: clip; }
+
+/* Images and embeds never exceed their container */
+img, svg, iframe { max-width: 100%; }
+
+/* Form fields always fill their column and never spill out of the card */
+.form-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.form-control-group { min-width: 0; }
+.form-control-group input,
+.form-control-group textarea {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Project pill labels stay in one piece */
+.badge-year { display: inline-block; white-space: nowrap; }
+
+/* Readable tech tags */
+.project-tech span { font-size: 0.75rem; }
+
+/* Comfortable tap targets */
+.mobile-menu-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-link { min-height: 44px; }
+
+.hire-btn { text-align: center; }
+
+@media (max-width: 768px) {
+  .form-row { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 576px) {
+  .badge-year { margin: 6px 0 0; }
+  .sub-project-item h3, .project-card h3 { line-height: 1.35; }
+  .hire-btn { font-size: 0.85rem; padding: 11px 12px; }
+  .section-title { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 360px) {
+  .hero-title { font-size: 2.2rem; }
+  .hero-stats strong { font-size: 1.4rem; }
+  .quick-card .qc-hint { font-size: 0.72rem; }
+}
+
+.item-badge { font-size: 0.75rem; }
