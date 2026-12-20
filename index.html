@@ -2,8 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <!-- Security: restrict what this page may load/run (GitHub Pages cannot send headers) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self' https://api.iriyasat.dev; form-action https://api.iriyasat.dev; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ibrahim Hasan | Computer Science Student & Technical Freelancer</title>
+  <title>Ibrahim Hasan | Computer Science Graduate & Technical Freelancer</title>
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   
@@ -16,7 +19,7 @@
   <link rel="stylesheet" href="style.css">
   
   <!-- FontAwesome for Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
 
@@ -44,7 +47,7 @@
         <a href="#experience" class="nav-link">Experience</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#credentials" class="nav-link">Credentials</a>
-        <a href="assets/cv.pdf" download="Ibrahim_Hasan_CV.pdf" class="nav-link cv-download"><i class="fa-solid fa-arrow-down-to-line"></i> Resume</a>
+        <a href="assets/Ibrahim_Hasan_CV.pdf" download="Ibrahim_Hasan_CV.pdf" class="nav-link cv-download"><i class="fa-solid fa-arrow-down-to-line"></i> Resume</a>
         <a href="#contact" class="btn btn-primary contact-btn">Get In Touch</a>
       </nav>
 
@@ -64,7 +67,7 @@
     <a href="#experience" class="mobile-nav-link">Experience</a>
     <a href="#projects" class="mobile-nav-link">Projects</a>
     <a href="#credentials" class="mobile-nav-link">Credentials</a>
-    <a href="assets/cv.pdf" download="Ibrahim_Hasan_CV.pdf" class="mobile-nav-link"><i class="fa-solid fa-arrow-down-to-line"></i> Resume</a>
+    <a href="assets/Ibrahim_Hasan_CV.pdf" download="Ibrahim_Hasan_CV.pdf" class="mobile-nav-link"><i class="fa-solid fa-arrow-down-to-line"></i> Resume</a>
     <a href="#contact" class="btn btn-primary mobile-contact-btn">Get In Touch</a>
   </div>
 
@@ -75,7 +78,7 @@
         <div class="hero-content">
           <div class="hero-badge">
             <span class="badge-dot"></span>
-            <span class="badge-text">Available for contracts & collaborations</span>
+            <span class="badge-text">Open to technical, data &amp; operations roles</span>
           </div>
           
           <h1 class="hero-title">
@@ -89,25 +92,25 @@
           </div>
 
           <p class="hero-subtitle">
-            A Computer Science & Engineering student at Independent University, Bangladesh. Backed by a strong track record of technical freelancing since 2016, I design robust software systems, implement IoT hardware solutions, and deliver data-driven research.
+            A Computer Science graduate of Independent University, Bangladesh (Class of 2026). Backed by technical freelancing since 2016, I build full-stack software with Python and Django, implement IoT hardware solutions, and deliver data-driven research and reporting.
           </p>
 
           <div class="hero-actions">
             <a href="#projects" class="btn btn-accent">
               <span>View Projects</span> <i class="fa-solid fa-arrow-right"></i>
             </a>
-            <a href="assets/cv.pdf" download="Ibrahim_Hasan_CV.pdf" class="btn btn-outline">
+            <a href="assets/Ibrahim_Hasan_CV.pdf" download="Ibrahim_Hasan_CV.pdf" class="btn btn-outline">
               <i class="fa-solid fa-file-pdf"></i> <span>Download CV</span>
             </a>
           </div>
 
           <div class="social-links">
-            <a href="https://github.com/iriyasat" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://linkedin.com/in/ihriyasat" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://twitter.com/ihriyasat" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-            <a href="https://instagram.com/iriyasat" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://facebook.com/ihriyasat" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="https://wa.me/+8801791928002" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://github.com/iriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/ihriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://twitter.com/ihriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://instagram.com/iriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com/ihriyasat" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/+8801791928002" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
           </div>
         </div>
 
@@ -120,10 +123,10 @@
             </div>
             <div class="profile-meta">
               <h3>Ibrahim Hasan</h3>
-              <p class="profile-role">CS Student &amp; Freelancer</p>
+              <p class="profile-role">CS Graduate &amp; Freelancer</p>
               <div class="meta-item"><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</div>
               <div class="meta-item"><i class="fa-solid fa-envelope"></i> ihriyasat@gmail.com</div>
-              <div class="meta-item"><i class="fa-solid fa-phone"></i> +880 1791 928002</div>
+              <div class="meta-item"><i class="fa-solid fa-phone"></i> +880 1677 932666</div>
             </div>
           </div>
         </div>
@@ -144,7 +147,7 @@
               Born in Jeddah and raised in Narayanganj, I am currently based in Dhaka, Bangladesh. My passion lies in building interactive applications and designing IoT networks that bridge the gap between abstract software systems and physical hardware interfaces.
             </p>
             <p>
-              I am pursuing a Bachelor of Science in Computer Science & Engineering with a Minor in International Business at Independent University, Bangladesh (IUB). Through my studies and rigorous self-directed development, I have built systems using Raspberry Pi, microcontrollers, and multiple programming frameworks.
+              I graduated in November 2026 with a Bachelor of Science in Computer Science and a Minor in International Business from Independent University, Bangladesh (IUB). During an MIS internship I built a full-stack ERP with Python, Django, DRF, and MySQL, and through self-directed projects I have built systems using Raspberry Pi, microcontrollers, and multiple programming frameworks. I am now seeking a technical, data, or operations role.
             </p>
             
             <div class="languages-block">
@@ -171,12 +174,13 @@
             <h3>Academic History</h3>
             <div class="education-timeline">
               <div class="edu-item">
-                <span class="edu-year">2021 – Present</span>
+                <span class="edu-year">2021 – Nov 2026</span>
                 <div class="edu-details">
                   <h4>Bachelor of Science in Computer Science</h4>
                   <h5>Independent University, Bangladesh (IUB)</h5>
                   <p class="edu-minor">Minor in International Business</p>
-                  <p class="edu-coursework">Coursework: DBMS, Operating Systems, Web Application Development, Software Engineering, Computer Networks</p>
+                  <p class="edu-coursework">Coursework: DBMS, Operating Systems, Web Applications, Software Engineering, Computer Networks</p>
+                  <p class="edu-coursework">Graduated November 2026 · Completed the Live Field Experience (LFE) programme</p>
                 </div>
               </div>
               
@@ -184,7 +188,8 @@
                 <span class="edu-year">2017 – 2021</span>
                 <div class="edu-details">
                   <h4>International Advanced Levels (IAL) A-Levels</h4>
-                  <h5>Changes - An English Medium School</h5>
+                  <h5>British Council &amp; Changes - An English Medium School</h5>
+                  <p class="edu-coursework">Edexcel International Examinations programme</p>
                 </div>
               </div>
 
@@ -193,6 +198,7 @@
                 <div class="edu-details">
                   <h4>International Ordinary Levels (IGCSE) O-Levels</h4>
                   <h5>Changes - An English Medium School</h5>
+                  <p class="edu-coursework">Edexcel International Examinations programme</p>
                 </div>
               </div>
             </div>
@@ -253,8 +259,8 @@
                 <h4>Databases</h4>
                 <div class="skill-tags">
                   <span>SQL</span>
-                  <span>Microsoft SQL Server</span>
                   <span>MySQL</span>
+                  <span>Microsoft SQL Server</span>
                 </div>
               </div>
               <div class="skill-category">
@@ -262,7 +268,10 @@
                 <div class="skill-tags">
                   <span>REST APIs</span>
                   <span>Postman</span>
-                  <span>Git</span>
+                  <span>Git / GitHub</span>
+                  <span>Linux / Raspberry Pi</span>
+                  <span>Networking (CCNA)</span>
+                  <span>Cybersecurity Fundamentals</span>
                   <span>Cisco Packet Tracer</span>
                   <span>Arduino IDE</span>
                   <span>Visual Studio</span>
@@ -275,15 +284,18 @@
           <!-- Card 3 -->
           <div class="skills-card">
             <div class="skills-card-header">
-              <i class="fa-solid fa-briefcase"></i>
-              <h3>Office &amp; Productivity</h3>
+              <i class="fa-solid fa-chart-line"></i>
+              <h3>Data &amp; Reporting</h3>
             </div>
             <div class="skills-card-body">
               <div class="skill-category">
-                <h4>Office &amp; Productivity</h4>
+                <h4>Data &amp; Office Tools</h4>
                 <div class="skill-tags">
-                  <span>Microsoft Word</span>
+                  <span>Pandas</span>
                   <span>Microsoft Excel</span>
+                  <span>Google Sheets</span>
+                  <span>Dashboards &amp; Trackers</span>
+                  <span>Microsoft Word</span>
                   <span>Microsoft PowerPoint</span>
                 </div>
               </div>
@@ -291,9 +303,11 @@
                 <h4>Services &amp; Operations</h4>
                 <div class="skill-tags">
                   <span>Web Research</span>
-                  <span>Data Entry</span>
-                  <span>Virtual Assistant</span>
+                  <span>Data Collection</span>
                   <span>Data Analysis</span>
+                  <span>Data Entry</span>
+                  <span>Virtual Assistance</span>
+                  <span>Client Management</span>
                 </div>
               </div>
             </div>
@@ -316,9 +330,9 @@
               <span class="exp-location">Dhaka, Bangladesh</span>
             </div>
             <div class="exp-content">
-              <h3>Intern, MIS Department (ICT)</h3>
+              <h3>Software Development Intern, MIS (ICT Wing)</h3>
               <p class="exp-desc">
-                Developed and maintained backend services using Python and Django. Wrote and optimized SQL queries (SELECT, JOIN, GROUP BY) for database operations and reporting using Microsoft SQL Server. Built and tested REST API endpoints using Postman and maintained Git repositories with clean commit/push/pull workflows.
+                Designed and developed an Automotive Sales ERP and customer-facing e-commerce platform (internship training project) using Python, Django, DRF, and MySQL. Built RESTful APIs for vehicle inventory tracking, customer profiles, atomic sales transactions, and automated invoicing pipelines, plus multi-filter vehicle search, a real-time asynchronous wishlist/cart, and multi-vehicle comparison. Optimized complex analytical reporting queries with raw SQL to reduce ORM overhead and speed up financial and sales dashboards.
               </p>
             </div>
           </div>
@@ -326,13 +340,13 @@
           <div class="experience-item">
             <div class="exp-meta">
               <span class="exp-date">Jun 2016 – Present</span>
-              <h4 class="exp-company">PeoplePerHour</h4>
-              <span class="exp-location">Remote</span>
+              <h4 class="exp-company">PeoplePerHour (Freelance)</h4>
+              <span class="exp-location">Remote, Bangladesh</span>
             </div>
             <div class="exp-content">
-              <h3>Web Researcher, Data Analyst &amp; Virtual Assistant</h3>
+              <h3>Web Research, Data Entry &amp; Virtual Assistant</h3>
               <p class="exp-desc">
-                Engage in contract-based projects delivering structured market research, target data collection, and deep web scraping solutions for international clients. Provide operations support and handle complex Excel-based data organization workflows.
+                Conduct web research, data collection, and data analysis for international clients across diverse industries. Clean, organize, and structure client data in Excel and Google Sheets, delivering trackers, reports, and ready-to-use datasets. Perform market research and web scraping to deliver actionable insights, and provide administrative support across multiple concurrent engagements with repeat clients.
               </p>
             </div>
           </div>
@@ -344,9 +358,9 @@
               <span class="exp-location">Dhaka, Bangladesh</span>
             </div>
             <div class="exp-content">
-              <h3>Part-time Teacher</h3>
+              <h3>Teacher (Part-time)</h3>
               <p class="exp-desc">
-                Instructed students one-on-one, delivering targeted curriculum paths in mathematics, sciences, and introductory computing. Evaluated and structured customized tutoring plans to enhance students' logical thinking and academic success.
+                Provided one-on-one tutoring for elementary-level students, tailoring lesson plans to individual learning needs. Improved student understanding through structured, outcome-focused teaching methods.
               </p>
             </div>
           </div>
@@ -366,7 +380,7 @@
             <span class="project-category">Internship Project</span>
             <h3>Automotive Sales ERP &amp; E-Commerce Platform</h3>
             <p class="project-desc">
-              Built a full-stack automotive ERP and e-commerce portal with Python, Django, DRF, MySQL, and JavaScript. Implemented 9-level RBAC access control, vehicle inventory tracking, atomic sales transaction invoicing, and DRF REST APIs.
+              Built a full-stack automotive ERP and e-commerce portal with Python, Django, DRF, MySQL, and JavaScript. Implemented 9-level RBAC access control, vehicle inventory tracking, atomic sales transaction invoicing, a real-time async wishlist/cart, and DRF REST APIs.
             </p>
             <div class="project-tech">
               <span>Python</span>
@@ -375,7 +389,7 @@
               <span>MySQL</span>
               <span>JavaScript</span>
             </div>
-            <a href="https://github.com/iriyasat/internship_django_project" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> View Repository</a>
+            <a href="https://github.com/iriyasat/internship_django_project" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> View Repository</a>
           </div>
 
           <!-- Merged Box 1: Software & Web Applications -->
@@ -384,27 +398,27 @@
             <div class="sub-project-item">
               <h3>Otithi <span class="badge-year">University Project (2025)</span></h3>
               <p class="project-desc">
-                Developed a software application featuring user authentication, database management, and interactive UI workflows.
+                Developed a full-stack web application as a university software engineering project, including the Software Requirements Specification (SRS).
               </p>
               <div class="project-tech">
-                <span>Java</span>
-                <span>SQL</span>
-                <span>SceneBuilder</span>
+                <span>Python</span>
+                <span>Flask</span>
+                <span>MySQL</span>
               </div>
-              <a href="https://github.com/iriyasat/Otithi" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> View Repository</a>
+              <a href="https://github.com/iriyasat/Otithi" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> View Repository</a>
             </div>
 
             <div class="sub-project-item">
               <h3>GreenGrid <span class="badge-year">University Project (2023)</span></h3>
               <p class="project-desc">
-                Built a web application platform for energy monitoring and green grid data visualization.
+                Built a web application focused on environmental data management and visualization.
               </p>
               <div class="project-tech">
                 <span>HTML5 / CSS3</span>
                 <span>JavaScript</span>
                 <span>Data Visualizations</span>
               </div>
-              <a href="https://github.com/iriyasat" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> View Profile</a>
+              <a href="https://github.com/iriyasat" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> View Profile</a>
             </div>
           </div>
 
@@ -412,9 +426,9 @@
           <div class="project-card">
             <span class="project-category">IoT &amp; Systems Engineering</span>
             <div class="sub-project-item">
-              <h3>EnviroGuardian <span class="badge-year">University Project (2025)</span></h3>
+              <h3>EnviroGuardian <span class="badge-year">University Project · Team of Five (2025)</span></h3>
               <p class="project-desc">
-                Designed an IoT environmental monitoring system for real-time tracking of weather, pollution, and air-quality metrics.
+                Designed and implemented an IoT trigger-alert system for real-time weather, pollution, and air-quality monitoring, with alerts fired when thresholds are crossed.
               </p>
               <div class="project-tech">
                 <span>ESP8266 NodeMCU</span>
@@ -422,20 +436,20 @@
                 <span>DHT22</span>
                 <span>MQ135 / MQ9</span>
               </div>
-              <a href="https://github.com/iriyasat/EnviroGuardian" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> View Repository</a>
+              <a href="https://github.com/iriyasat/EnviroGuardian" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> View Repository</a>
             </div>
 
             <div class="sub-project-item">
               <h3>RetroPie Gaming Device <span class="badge-year">Self Project (2026)</span></h3>
               <p class="project-desc">
-                Configured and assembled a retro gaming system using Raspberry Pi, Linux-based emulation software, and custom controller mappings.
+                Built a retro gaming system on Raspberry Pi, integrating hardware and software configuration for emulation with Linux-based software and custom controller mappings.
               </p>
               <div class="project-tech">
                 <span>Raspberry Pi</span>
                 <span>Linux</span>
                 <span>RetroPie</span>
               </div>
-              <a href="https://github.com/iriyasat" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> View Profile</a>
+              <a href="https://github.com/iriyasat" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> View Profile</a>
             </div>
           </div>
         </div>
@@ -528,15 +542,15 @@
                   <div class="item-info">
                     <strong>Joint Secretary, Sports | Dhanmondi Progoti Sangha</strong>
                     <span>Hatirpool, Dhaka, Bangladesh | Dec 2024 – Present</span>
-                    <p class="item-desc">Manage and coordinate a 2nd Division cricket team, overseeing player selection, scheduling, and match-day logistics.</p>
+                    <p class="item-desc">Manage and coordinate a 2nd Division cricket team, overseeing player selection, scheduling, and match-day logistics, and lead event planning to drive club performance and participation.</p>
                   </div>
                 </li>
                 <li>
                   <span class="item-badge role">Member</span>
                   <div class="item-info">
                     <strong>General Member | EMK Center (American Cultural Center)</strong>
-                    <span>Gulshan, Dhaka, Bangladesh | Dec 2023 – Present</span>
-                    <p class="item-desc">Participate in workshops on facilitation, communication, and workshop design.</p>
+                    <span>Gulshan, Dhaka, Bangladesh | Dec 2024 – Present</span>
+                    <p class="item-desc">Participate in professional development workshops on facilitation, communication, and educational workshop design, and contribute to workshop leadership initiatives promoting cross-cultural exchange and community engagement.</p>
                   </div>
                 </li>
               </ul>
@@ -618,12 +632,12 @@
       </div>
       <div class="footer-right">
         <div class="footer-social-icons">
-          <a href="https://github.com/iriyasat" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://linkedin.com/in/ihriyasat" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://twitter.com/ihriyasat" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://instagram.com/iriyasat" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="https://facebook.com/ihriyasat" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://wa.me/+8801791928002" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://github.com/iriyasat" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/ihriyasat" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://twitter.com/ihriyasat" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://instagram.com/iriyasat" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com/ihriyasat" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/+8801791928002" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
       </div>
     </div>

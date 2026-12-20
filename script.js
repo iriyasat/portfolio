@@ -27,7 +27,7 @@ window.addEventListener('scroll', () => {
 
 // --- Typing Animation (Subtitles) ---
 const typingText = document.querySelector('.typing-text');
-const words = ["Software Systems.", "IoT Hardware.", "AI Prompt Engineering.", "Web Research."];
+const words = ["Full-Stack Django Apps.", "Data Analysis & Reporting.", "IoT Hardware.", "Web Research."];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
